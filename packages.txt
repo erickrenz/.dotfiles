@@ -47,6 +47,7 @@ swaylock
 swaybg
 xdg-desktop-portal-wlr
 polkit-gnome
+gnome-keyring
 brightnessctl
 playerctl
 alacritty
